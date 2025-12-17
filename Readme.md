@@ -34,4 +34,4 @@ gcc portscan.c -o portscan
 - Implementar limites de taxa para evitar sobrecarregar a rede.
 
 ## 👤 Autor
-Desenvolvido por **[Jorge Martin]**
+Desenvolvido por **Jorge Martin**
